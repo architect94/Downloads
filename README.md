@@ -9,11 +9,11 @@ This is an early playtest build. Thanks for trying it.
 
 | Where you'll play | Get it |
 |---|---|
-| **Android phone or tablet** | [EvolutionOfGaming.apk](https://github.com/architect94/Downloads/releases/latest/download/EvolutionOfGaming.apk) |
-| **Windows PC** | [EvolutionOfGaming-Windows.zip](https://github.com/architect94/Downloads/releases/latest/download/EvolutionOfGaming-Windows.zip) |
-| Web version (unzip and host, or wait for the itch.io page) | [EvolutionOfGaming-Web.zip](https://github.com/architect94/Downloads/releases/latest/download/EvolutionOfGaming-Web.zip) |
+| **In your browser** (no install) | [Play now](https://architect94.github.io/Downloads/play/) |
+| **Android phone or tablet** | [EvolutionOfGaming.apk](https://github.com/architect94/Downloads/raw/main/builds/EvolutionOfGaming.apk) |
+| **Windows PC** | [EvolutionOfGaming-Windows.zip](https://github.com/architect94/Downloads/raw/main/builds/EvolutionOfGaming-Windows.zip) |
 
-These links always point to the newest build. Older builds are on the [Releases page](https://github.com/architect94/Downloads/releases).
+These links always point to the newest build (28 November 2026).
 
 ## Installing
 
@@ -23,8 +23,8 @@ Install. To update later, install the new APK over the old one.
 **Windows:** unzip the folder anywhere and run `EvolutionOfGaming.exe`. Windows may say it protected your PC because the
 game isn't signed yet: click **More info**, then **Run anyway**.
 
-**Web version:** a browser can't open it straight from the zip; it needs a web server. A play-in-your-browser
-link is coming with the itch.io page.
+**Browser:** works best in Chrome, Edge or Firefox on a computer. The first load takes a minute (about 120 MB). Your
+save stays in that browser.
 
 ## Telling me what you think
 
