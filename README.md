@@ -11,7 +11,7 @@ This is an early playtest build. Thanks for trying it.
 |---|---|
 | **In your browser** (no install) | [Play now](https://architect94.github.io/Downloads/play/) |
 | **Android phone or tablet** | [EvolutionOfGaming.apk](https://github.com/architect94/Downloads/raw/main/builds/EvolutionOfGaming.apk) |
-| **Windows PC** | [EvolutionOfGaming-Windows.zip](https://github.com/architect94/Downloads/raw/main/builds/EvolutionOfGaming-Windows.zip) |
+| **Windows PC** | two files: [EvolutionOfGaming.exe](https://github.com/architect94/Downloads/raw/main/builds/windows/EvolutionOfGaming.exe) and [EvolutionOfGaming.pck](https://github.com/architect94/Downloads/raw/main/builds/windows/EvolutionOfGaming.pck) |
 
 These links always point to the newest build (28 November 2026).
 
@@ -20,7 +20,7 @@ These links always point to the newest build (28 November 2026).
 **Android:** open the APK on your phone. If it asks, allow your browser or file app to install unknown apps, then tap
 Install. To update later, install the new APK over the old one.
 
-**Windows:** unzip the folder anywhere and run `EvolutionOfGaming.exe`. Windows may say it protected your PC because the
+**Windows:** download both files into the same folder and run `EvolutionOfGaming.exe` (the game is too big for one zip on GitHub). Windows may say it protected your PC because the
 game isn't signed yet: click **More info**, then **Run anyway**.
 
 **Browser:** works best in Chrome, Edge or Firefox on a computer. The first load takes a minute (about 120 MB). Your
