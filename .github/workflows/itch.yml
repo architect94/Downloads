@@ -1,0 +1,61 @@
+# Publish the current builds to itch.io with butler (https://itch.io/docs/butler/).
+# Runs only when started by hand: Actions -> "Publish to itch" -> Run workflow.
+# Needs the repo secret BUTLER_API_KEY (an itch.io API key, from itch.io account settings -> API keys).
+name: Publish to itch
+
+on:
+  workflow_dispatch:
+    inputs:
+      web:
+        description: "Web (play in browser)"
+        type: boolean
+        default: true
+      windows:
+        description: "Windows download"
+        type: boolean
+        default: true
+      android:
+        description: "Android APK"
+        type: boolean
+        default: false
+
+env:
+  ITCH_GAME: xalorin/evolution-of-gaming
+  BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the itch key is set
+        run: |
+          if [ -z "$BUTLER_API_KEY" ]; then
+            echo "::error::Add the BUTLER_API_KEY secret first (repo Settings -> Secrets and variables -> Actions)."
+            exit 1
+          fi
+
+      - name: Install butler
+        run: |
+          curl -sSfL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d "$HOME/butler"
+          chmod +x "$HOME/butler/butler"
+          echo "$HOME/butler" >> "$GITHUB_PATH"
+
+      - name: Version
+        run: echo "VERSION=$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}" >> "$GITHUB_ENV"
+
+      - name: Web (html5 channel)
+        if: ${{ inputs.web }}
+        run: butler push play "$ITCH_GAME:html5" --userversion "$VERSION"
+
+      - name: Windows (windows channel)
+        if: ${{ inputs.windows }}
+        run: butler push builds/windows "$ITCH_GAME:windows" --userversion "$VERSION"
+
+      - name: Android (android channel)
+        if: ${{ inputs.android }}
+        run: |
+          mkdir -p android && cp builds/EvolutionOfGaming.apk android/
+          butler push android "$ITCH_GAME:android" --userversion "$VERSION"
