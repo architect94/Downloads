@@ -13,7 +13,7 @@ This is an early playtest build. Thanks for trying it.
 | **Android phone or tablet** | [EvolutionOfGaming.apk](https://github.com/architect94/Downloads/raw/main/builds/EvolutionOfGaming.apk) |
 | **Windows PC** | two files: [EvolutionOfGaming.exe](https://github.com/architect94/Downloads/raw/main/builds/windows/EvolutionOfGaming.exe) and [EvolutionOfGaming.pck](https://github.com/architect94/Downloads/raw/main/builds/windows/EvolutionOfGaming.pck) |
 
-These links always point to the newest build (6 December 2026).
+These links always point to the newest build (7 December 2026).
 
 ## Installing
 
