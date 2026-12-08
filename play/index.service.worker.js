@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796756369|3829739';
+const CACHE_VERSION = '1796763741|13979501';
 /** @type {string} */
 const CACHE_PREFIX = 'Evolution of Gam-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
